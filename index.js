@@ -46,6 +46,49 @@
 
 
 
+// 4-masala ------------>
+
+// let obj = {
+//   name: "Usmon",
+//   age: 22,
+//   surname: "Aliyev",
+//   birthYear: "2000",
+//   money: 4000,
+//   a: 77
+// }
+
+// function sumNumbers(oby) {
+//   let sum = 0;
+
+//   for (let key in oby) {
+//     if (typeof oby[key] === "number") {
+//       sum += oby[key];
+//     }
+//   }
+
+//   return sum;
+// }
+
+// console.log(sumNumbers(obj));
+
+
+
+// 5-masala
+
+// function clone(arr) {
+//   let result = [];
+
+//   for (let i = 0; i < arr.length; i++) {
+//     result.push([...arr]);
+//   }
+
+//   return result;
+// }
+
+// console.log(clone([1, 1]))
+// console.log(clone([1, 2, 3]))
+// console.log(clone(["x", "y", "z", "c"]))
+
 // 7-masala ------------>
 
 // function nSon(n) {
@@ -78,6 +121,30 @@
 // return abs
 // }
 // console.log(reverseWord(["h", "e", "l", "l", "o"]));
+
+
+
+// 9-masala ------------->
+
+// function lets(s) {
+//   let result = "";
+
+//   for (let i = 0; i < s.length; i++) {
+//     const abs = s[i];
+
+//     if (abs === "I") {
+//       result += "A";
+//     } else if (abs === "A") {
+//       result += "I";
+//     } else {
+//       result += abs;
+//     }
+//   }
+
+//   return result;
+// }
+
+// console.log(lets("IceCreAm")); 
 
 
 // 10-masala -------------->
